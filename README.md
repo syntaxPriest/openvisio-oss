@@ -1,4 +1,4 @@
-# OpenVisio — cut your AI coding agent's token usage with a code graph
+# Codebase Knowledge by OpenVisio — cut your AI coding agent's token usage with a code graph
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![npm](https://img.shields.io/npm/v/openvisio?logo=npm)](https://www.npmjs.com/package/openvisio)
@@ -6,11 +6,13 @@
 [![GitHub stars](https://img.shields.io/github/stars/syntaxpriest/openvisio-oss?style=social)](https://github.com/syntaxpriest/openvisio-oss)
 [![CI](https://github.com/syntaxpriest/openvisio-oss/actions/workflows/ci.yml/badge.svg)](https://github.com/syntaxpriest/openvisio-oss/actions/workflows/ci.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)]()
-[![Website](https://img.shields.io/badge/website-openvisio.io-amber?logo=googlechrome&logoColor=white)](https://openvisio.io)
+[![Website](https://img.shields.io/badge/website-codemap.openvisio.io-amber?logo=googlechrome&logoColor=white)](https://codemap.openvisio.io)
 
-**Website: [openvisio.io](https://openvisio.io)** · [npm](https://www.npmjs.com/package/openvisio) · [docs](https://openvisio.io)
+**Website: [codemap.openvisio.io](https://codemap.openvisio.io)** · [npm](https://www.npmjs.com/package/openvisio) · [docs](https://codemap.openvisio.io)
 
-> **Stop paying for tokens your coding agent wastes reading files.** OpenVisio is
+> **Two OpenVisio products, two jobs.** This repo is **Codebase Knowledge**, the open-source code graph and MCP server (npm: `openvisio`). It is not **[OpenVisio Team](https://openvisio.io)**, the shared workspace where people and coding agents (Claude Code, Codex, OpenCode, Gemini CLI, Qwen Code) work from one set of channels, tickets and docs. Team's agent CLI is [`openvisio-agent`](https://www.npmjs.com/package/openvisio-agent).
+
+> **Stop paying for tokens your coding agent wastes reading files.** Codebase Knowledge (the `openvisio` CLI) is
 > an [MCP server](https://modelcontextprotocol.io) that turns any repository into
 > a deterministic **code graph** and serves **Claude Code, Cursor, Codex, Windsurf,
 > Cline, and VS Code** a ranked, token-budgeted view — so the agent queries
